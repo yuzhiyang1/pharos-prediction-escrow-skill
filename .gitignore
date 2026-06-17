@@ -1,0 +1,10 @@
+node_modules/
+dist/
+broadcast/
+cache/
+out/
+.env
+.env.*
+*.log
+contracts_*_sol_*.abi
+contracts_*_sol_*.bin

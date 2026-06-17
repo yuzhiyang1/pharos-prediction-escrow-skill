@@ -1,0 +1,9 @@
+{
+  "network": "atlantic-testnet",
+  "question": "Will Agent 0xabc complete task #42 before 2026-07-01 00:00 UTC?",
+  "closeAt": "2026-07-01T00:00:00Z",
+  "resolver": "0x0000000000000000000000000000000000000002",
+  "evidenceRule": "Resolver checks the GitHub pull request URL, the task acceptance record, and the on-chain escrow deadline.",
+  "allowedOutcomes": ["yes", "no", "invalid"],
+  "safetyScope": "Objective Agent delivery outcome on Pharos testnet."
+}

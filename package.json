@@ -1,0 +1,21 @@
+{
+  "name": "pharos-prediction-escrow-skill",
+  "version": "0.1.0",
+  "description": "Agent-ready Skill for prediction escrow markets and forecaster reputation on Pharos.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo": "node scripts/prediction-market-cli.mjs demo",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "pharos",
+    "agent-skill",
+    "prediction-market",
+    "escrow",
+    "reputation"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}

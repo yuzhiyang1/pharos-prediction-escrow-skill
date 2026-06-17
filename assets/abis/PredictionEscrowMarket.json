@@ -1,0 +1,97 @@
+[
+  {
+    "type": "function",
+    "name": "createMarket",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      { "name": "question", "type": "string" },
+      { "name": "closeTime", "type": "uint64" },
+      { "name": "resolver", "type": "address" },
+      { "name": "evidenceSpec", "type": "string" }
+    ],
+    "outputs": [{ "name": "marketId", "type": "uint256" }]
+  },
+  {
+    "type": "function",
+    "name": "stake",
+    "stateMutability": "payable",
+    "inputs": [
+      { "name": "marketId", "type": "uint256" },
+      { "name": "yesSide", "type": "bool" }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "submitEvidence",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      { "name": "marketId", "type": "uint256" },
+      { "name": "evidenceURI", "type": "string" }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "resolve",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      { "name": "marketId", "type": "uint256" },
+      { "name": "outcome", "type": "uint8" },
+      { "name": "finalEvidenceURI", "type": "string" }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "claim",
+    "stateMutability": "nonpayable",
+    "inputs": [{ "name": "marketId", "type": "uint256" }],
+    "outputs": [{ "name": "payout", "type": "uint256" }]
+  },
+  {
+    "type": "function",
+    "name": "previewPayout",
+    "stateMutability": "view",
+    "inputs": [
+      { "name": "marketId", "type": "uint256" },
+      { "name": "forecaster", "type": "address" }
+    ],
+    "outputs": [{ "name": "payout", "type": "uint256" }]
+  },
+  {
+    "type": "function",
+    "name": "reputations",
+    "stateMutability": "view",
+    "inputs": [{ "name": "", "type": "address" }],
+    "outputs": [
+      { "name": "resolvedMarkets", "type": "uint64" },
+      { "name": "correctPredictions", "type": "uint64" },
+      { "name": "totalStaked", "type": "uint256" },
+      { "name": "totalWon", "type": "uint256" }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "MarketCreated",
+    "inputs": [
+      { "name": "marketId", "type": "uint256", "indexed": true },
+      { "name": "creator", "type": "address", "indexed": true },
+      { "name": "resolver", "type": "address", "indexed": true },
+      { "name": "closeTime", "type": "uint64", "indexed": false },
+      { "name": "question", "type": "string", "indexed": false },
+      { "name": "evidenceSpec", "type": "string", "indexed": false }
+    ],
+    "anonymous": false
+  },
+  {
+    "type": "event",
+    "name": "MarketResolved",
+    "inputs": [
+      { "name": "marketId", "type": "uint256", "indexed": true },
+      { "name": "outcome", "type": "uint8", "indexed": false },
+      { "name": "evidenceURI", "type": "string", "indexed": false }
+    ],
+    "anonymous": false
+  }
+]
